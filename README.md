@@ -36,94 +36,8 @@ muskan@devspace:~$ echo "AI/ML Enthusiast • Systems Researcher"
   <img src="./assets/plates/quote_dark.svg" width="100%" alt="The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves. Ada Lovelace, Notes, 1843." />
 </picture>
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/sec_domains_dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/plates/sec_domains_light.svg" />
-  <img src="./assets/plates/sec_domains_dark.svg" width="100%" alt="02 Domains" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/domains_dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/plates/domains_light.svg" />
-  <img src="./assets/plates/domains_dark.svg" width="100%" alt="Five domains orbiting one habit. Agentic AI: CrewAI, LangGraph, multi-agent. FinTech research: vishing detection, fraud prevention. Computer vision: OpenCV, MediaPipe. Quant systems: analysis, feature engineering. Machine learning: PyTorch, Bi-LSTM, TensorFlow. The habit: turn data into models, then into insight." />
-</picture>
-
 ---
 
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 💻 Languages & Frameworks  
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)  
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) 
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)  
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
-
-### 🤖 AI, ML & Data Science
-
-![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white) 
-![LangChain](https://img.shields.io/badge/LangChain-00A67E?style=for-the-badge&logo=chain&logoColor=white) 
-![CrewAI](https://img.shields.io/badge/CrewAI-000000?style=for-the-badge&logo=ai&logoColor=white) 
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-AB5ACD?style=for-the-badge&logo=robot&logoColor=white) 
-![n8n](https://img.shields.io/badge/n8n-EA4B8B?style=for-the-badge&logo=n8n&logoColor=white)  
-![Local LLMs](https://img.shields.io/badge/Local%20LLMs-228B22?style=for-the-badge&logo=gnubash&logoColor=white) 
-![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) 
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) 
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) 
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) 
-![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white) 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)  
-
-### ⚙️ Tools & Environments  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) 
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) 
-![VS Code](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) 
-![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) 
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) 
-![AWS EC2](https://img.shields.io/badge/AWS%20EC2-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white) 
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)  
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white) 
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white) 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) 
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)  
-
-</div>
-
-
----
-
-## 📊 GitHub Analytics
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=muskanas78&hide_border=true&background=0D0B12&stroke=2B1E30&ring=C668EE&fire=E0142E&currStreakNum=F2ECF5&sideNums=F2ECF5&currStreakLabel=FF4F6C&sideLabels=D6A3EC&dates=98909C" height="180em" width="400px" style="display:inline-block; margin: 0 10px;"/>
-</div>
-
-<div align="center">
-
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=muskanas78&bg_color=0D0B12&color=D6A3EC&title_color=FF4F6C&line=C668EE&point=FF4F6C&area_color=9959B5&hide_border=true&area=true)](https://github.com/muskanas78)
-
-</div>
-
----
 
 
 ## 🏆 Featured Projects
@@ -213,6 +127,96 @@ AI-driven framework:
 
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/sec_domains_dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/plates/sec_domains_light.svg" />
+  <img src="./assets/plates/sec_domains_dark.svg" width="100%" alt="02 Domains" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/domains_dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/plates/domains_light.svg" />
+  <img src="./assets/plates/domains_dark.svg" width="100%" alt="Five domains orbiting one habit. Agentic AI: CrewAI, LangGraph, multi-agent. FinTech research: vishing detection, fraud prevention. Computer vision: OpenCV, MediaPipe. Quant systems: analysis, feature engineering. Machine learning: PyTorch, Bi-LSTM, TensorFlow. The habit: turn data into models, then into insight." />
+</picture>
+
+---
+
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 💻 Languages & Frameworks  
+![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) 
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) 
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)  
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) 
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)  
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
+
+### 🤖 AI, ML & Data Science
+
+![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white) 
+![LangChain](https://img.shields.io/badge/LangChain-00A67E?style=for-the-badge&logo=chain&logoColor=white) 
+![CrewAI](https://img.shields.io/badge/CrewAI-000000?style=for-the-badge&logo=ai&logoColor=white) 
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-AB5ACD?style=for-the-badge&logo=robot&logoColor=white) 
+![n8n](https://img.shields.io/badge/n8n-EA4B8B?style=for-the-badge&logo=n8n&logoColor=white)  
+![Local LLMs](https://img.shields.io/badge/Local%20LLMs-228B22?style=for-the-badge&logo=gnubash&logoColor=white) 
+![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) 
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)  
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) 
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) 
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) 
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) 
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) 
+![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white) 
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)  
+
+### ⚙️ Tools & Environments  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) 
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) 
+![VS Code](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) 
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) 
+![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) 
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) 
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) 
+![AWS EC2](https://img.shields.io/badge/AWS%20EC2-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white) 
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) 
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)  
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white) 
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white) 
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) 
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)  
+
+</div>
+
+
+---
+
+## 📊 GitHub Analytics
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=muskanas78&hide_border=true&background=0D0B12&stroke=2B1E30&ring=C668EE&fire=E0142E&currStreakNum=F2ECF5&sideNums=F2ECF5&currStreakLabel=FF4F6C&sideLabels=D6A3EC&dates=98909C" height="180em" width="400px" style="display:inline-block; margin: 0 10px;"/>
+</div>
+
+<div align="center">
+
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=muskanas78&bg_color=0D0B12&color=D6A3EC&title_color=FF4F6C&line=C668EE&point=FF4F6C&area_color=9959B5&hide_border=true&area=true)](https://github.com/muskanas78)
+
+</div>
+
+
+---
+
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/sec_record_dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/plates/sec_record_light.svg" />
   <img src="./assets/plates/sec_record_dark.svg" width="100%" alt="03 Record" />
@@ -231,7 +235,7 @@ AI-driven framework:
 
 **Elsewhere** · Enterprise HRMS, a monolith migrated to Spring Boot microservices with JWT/RBAC on AWS EC2, built with Easypaisa Digital Bank · NAaaS, HEC-sponsored news analytics research at the PCN Lab · Ascend v2, Artisan Roofing and SureMed QA at Adept (ATS)
 
-**Sessions** · Vice Head, Tech Workshops at GDGoC FAST, running online sessions for FAST students, including hosting a Senior AI Engineer from Google
+**Sessions** · Lead, Tech Workshops at GDGoC FAST, running online sessions for FAST students, including hosting a Senior AI Engineer from Google
 
 **Events** · Sponsorships Team Lead, IBM Qiskit Fall Fest 2026 with SIMT, awarded a shield · Operations and VIP relations, Indus AI Week (Ministry of IT &amp; Telecom) · Institutional liaison for ICADRP (Ministry of Law) delegates at the FAST job fair
 
