@@ -129,7 +129,7 @@ AI-driven framework:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/sec_domains_dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/plates/sec_domains_light.svg" />
-  <img src="./assets/plates/sec_domains_dark.svg" width="100%" alt="02 Domains" />
+  <img src="./assets/plates/sec_domains_dark.svg" width="100%" alt="01 Domains" />
 </picture>
 
 <picture>
@@ -219,7 +219,7 @@ AI-driven framework:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/sec_record_dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/plates/sec_record_light.svg" />
-  <img src="./assets/plates/sec_record_dark.svg" width="100%" alt="03 Record" />
+  <img src="./assets/plates/sec_record_dark.svg" width="100%" alt="02 Record" />
 </picture>
 
 <picture>
