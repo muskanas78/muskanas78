@@ -11,7 +11,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/quote_dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/plates/quote_light.svg" />
-  <img src="./assets/plates/quote_dark.svg" width="100%" alt="Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them. Frank Herbert, Dune, Appendix II." />
+  <img src="./assets/plates/quote_dark.svg" width="100%" alt="The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves. Ada Lovelace, Notes, 1843." />
 </picture>
 
 
