@@ -7,18 +7,18 @@ path,circle,g,rect,text{animation-timing-function:linear;animation-iteration-cou
 
 @media (prefers-reduced-motion: reduce){*{animation:none !important}stroke-dashoffset:0 !important;fill-opacity:1 !important;opacity:1 !important}}
 </style>
-<rect width="1160" height="300" fill="#08070C"/>
-<rect x="0.5" y="0.5" width="1159" height="299" fill="none" stroke="#231E30"/>
-<text x="36" y="74" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="2.6" fill="#B5A3EC">HONOURS</text>
-<line x1="36" y1="132" x2="1124" y2="132" stroke="#141021"/>
-<text x="36" y="152" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="2.6" fill="#B5A3EC">TEACHING</text>
-<line x1="36" y1="210" x2="1124" y2="210" stroke="#141021"/>
-<text x="36" y="230" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="2.6" fill="#B5A3EC">LEADING</text>
-<text x="36" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#EEECF5">Shield, IBM Qiskit Fall Fest 2026 (Sponsorships Team Lead)  ·  National Hackathon Runner-up, Replit AI x YMF (100+ teams)  ·</text>
-<text x="36" y="115" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#EEECF5">Dean's List of Honor, FAST-NUCES</text>
-<text x="36" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#EEECF5">Teaching Assistant and Lab Demonstrator, computing and analytics courses  ·  Workshops for 2,000+ students  ·</text>
-<text x="36" y="193" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#EEECF5">Instructor, Angels Garden (behavioural and cognitive programmes for neurodivergent youth)</text>
-<text x="36" y="254" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#EEECF5">Vice Head, Tech Workshops, GDGoC FAST (hosted a Senior AI Engineer from Google)  ·  Sponsorships Team Lead, Qiskit Fall Fest, SIMT  ·</text>
-<text x="36" y="271" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#EEECF5">Meri Kahani  ·  Operations, Indus AI Week (Ministry of IT &amp; Telecom)</text>
+<rect width="1160" height="300" fill="#0B070C"/>
+<rect x="0.5" y="0.5" width="1159" height="299" fill="none" stroke="#2B1E30"/>
+<text x="36" y="74" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="2.6" fill="#D6A3EC">HONOURS</text>
+<line x1="36" y1="132" x2="1124" y2="132" stroke="#1C1021"/>
+<text x="36" y="152" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="2.6" fill="#D6A3EC">TEACHING</text>
+<line x1="36" y1="210" x2="1124" y2="210" stroke="#1C1021"/>
+<text x="36" y="230" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="2.6" fill="#D6A3EC">LEADING</text>
+<text x="36" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#F2ECF5">Shield, IBM Qiskit Fall Fest 2026 (Sponsorships Team Lead)  ·  National Hackathon Runner-up, Replit AI x YMF (100+ teams)  ·</text>
+<text x="36" y="115" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#F2ECF5">Dean's List of Honor, FAST-NUCES</text>
+<text x="36" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#F2ECF5">Teaching Assistant and Lab Demonstrator, computing and analytics courses  ·  Workshops for 2,000+ students  ·</text>
+<text x="36" y="193" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#F2ECF5">Instructor, Angels Garden (behavioural and cognitive programmes for neurodivergent youth)</text>
+<text x="36" y="254" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#F2ECF5">Vice Head, Tech Workshops, GDGoC FAST (hosted a Senior AI Engineer from Google)  ·  Sponsorships Team Lead, Qiskit Fall Fest, SIMT  ·</text>
+<text x="36" y="271" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#F2ECF5">Meri Kahani  ·  Operations, Indus AI Week (Ministry of IT &amp; Telecom)</text>
 <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"><animate attributeName="seed" values="0;7;0" dur="0.9s" repeatCount="indefinite"/></feTurbulence><feColorMatrix type="saturate" values="0"/></filter><rect width="1160" height="300" filter="url(#grain)" opacity="0.04" fill="#808080"/>
 </svg>

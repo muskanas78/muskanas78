@@ -16,12 +16,12 @@
 
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1500&pause=500&color=4F8BFF&center=true&width=500&lines=AI%2FML+Developer;FinTech+Researcher;Computer+Vision;Quantitative+Systems" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1500&pause=500&color=FF4F6C&center=true&width=500&lines=AI%2FML+Developer;FinTech+Researcher;Computer+Vision;Quantitative+Systems" alt="Typing SVG">
 </div>
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2000&pause=800&color=7B68EE&center=true&vCenter=true&multiline=true&width=1200&height=200&lines=>+R%26D+Engineer+%40+Adept+(ATS)+Inc.+%7C+Fullstack+Developer+%40+Finova+Solutions;>+National+AI+Hackathon+Runner-up+%40+Replit+AI+x+YMF+%7C+Research+Assistant+%40+PCN+Lab;>+Vice+Head+Tech+Workshops+%40+GDGoC+%7C+Sponsorships+Lead+%40+IBM+Qiskit+Fall+Fest;>+BSc+Financial+Technology+%40+FAST+NUCES+%7C+Year+4+%7C+Graduating+2027;>+Specializing%3A+AI%2FML%2C+Quantitative+Analysis%2C+Agentic+AI)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2000&pause=800&color=C668EE&center=true&vCenter=true&multiline=true&width=1200&height=200&lines=>+R%26D+Engineer+%40+Adept+(ATS)+Inc.+%7C+Fullstack+Developer+%40+Finova+Solutions;>+National+AI+Hackathon+Runner-up+%40+Replit+AI+x+YMF+%7C+Research+Assistant+%40+PCN+Lab;>+Vice+Head+Tech+Workshops+%40+GDGoC+%7C+Sponsorships+Lead+%40+IBM+Qiskit+Fall+Fest;>+BSc+Financial+Technology+%40+FAST+NUCES+%7C+Year+4+%7C+Graduating+2027;>+Specializing%3A+AI%2FML%2C+Quantitative+Analysis%2C+Agentic+AI)
 
 </div>
 
@@ -76,7 +76,7 @@ muskan@devspace:~$ echo "AI/ML Enthusiast • Systems Researcher"
 ![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white) 
 ![LangChain](https://img.shields.io/badge/LangChain-00A67E?style=for-the-badge&logo=chain&logoColor=white) 
 ![CrewAI](https://img.shields.io/badge/CrewAI-000000?style=for-the-badge&logo=ai&logoColor=white) 
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-6A5ACD?style=for-the-badge&logo=robot&logoColor=white) 
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-AB5ACD?style=for-the-badge&logo=robot&logoColor=white) 
 ![n8n](https://img.shields.io/badge/n8n-EA4B8B?style=for-the-badge&logo=n8n&logoColor=white)  
 ![Local LLMs](https://img.shields.io/badge/Local%20LLMs-228B22?style=for-the-badge&logo=gnubash&logoColor=white) 
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
@@ -117,12 +117,12 @@ muskan@devspace:~$ echo "AI/ML Enthusiast • Systems Researcher"
 
 ## 📊 GitHub Analytics
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=muskanas78&theme=radical&hide_border=true" height="180em" width="400px" style="display:inline-block; margin: 0 10px;"/>
+  <img src="https://streak-stats.demolab.com/?user=muskanas78&hide_border=true&background=0D0B12&stroke=2B1E30&ring=C668EE&fire=E0142E&currStreakNum=F2ECF5&sideNums=F2ECF5&currStreakLabel=FF4F6C&sideLabels=D6A3EC&dates=98909C" height="180em" width="400px" style="display:inline-block; margin: 0 10px;"/>
 </div>
 
 <div align="center">
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=muskanas78&theme=react-dark&hide_border=true&area=true)](https://github.com/muskanas78)
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=muskanas78&bg_color=0D0B12&color=D6A3EC&title_color=FF4F6C&line=C668EE&point=FF4F6C&area_color=9959B5&hide_border=true&area=true)](https://github.com/muskanas78)
 
 </div>
 
@@ -265,5 +265,5 @@ If my research and dev intrigues you, let’s collaborate :)
 
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7B68EE&height=100&section=footer&reversal=true&gradientColor=6A5ACD" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=C668EE&height=100&section=footer&reversal=true&gradientColor=AB5ACD" width="100%"/>
 </div>
