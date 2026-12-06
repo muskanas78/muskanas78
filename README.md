@@ -4,16 +4,6 @@
   <img src="./assets/plates/hero_dark.svg" width="100%" alt="Muskan Ahmed Shaikh. BSc Financial Technology at FAST-NUCES Islamabad, R&D Engineer at Adept (ATS) Inc. Runner-up National AI Hackathon (Replit AI x YMF), 87.4% AUC on DeepDefense vishing detection, Dean's List of Honor, top 1% of the PCN R&D Lab research cohort. A red spider lily on a slender stem opens slowly from a closed bud inside three orbits of particles." />
 </picture>
 
-<p align="center">
-<a href="https://github.com/muskanas78">GitHub</a> &nbsp;·&nbsp; <a href="mailto:muskanas786@gmail.com">muskanas786@gmail.com</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/muskanas78">LinkedIn</a>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/quote_dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/plates/quote_light.svg" />
-  <img src="./assets/plates/quote_dark.svg" width="100%" alt="The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves. Ada Lovelace, Notes, 1843." />
-</picture>
-
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1500&pause=500&color=FF4F6C&center=true&width=500&lines=AI%2FML+Developer;FinTech+Researcher;Computer+Vision;Quantitative+Systems" alt="Typing SVG">
@@ -21,7 +11,7 @@
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2000&pause=800&color=C668EE&center=true&vCenter=true&multiline=true&width=1200&height=200&lines=>+R%26D+Engineer+%40+Adept+(ATS)+Inc.+%7C+Fullstack+Developer+%40+Finova+Solutions;>+National+AI+Hackathon+Runner-up+%40+Replit+AI+x+YMF+%7C+Research+Assistant+%40+PCN+Lab;>+Vice+Head+Tech+Workshops+%40+GDGoC+%7C+Sponsorships+Lead+%40+IBM+Qiskit+Fall+Fest;>+BSc+Financial+Technology+%40+FAST+NUCES+%7C+Year+4+%7C+Graduating+2027;>+Specializing%3A+AI%2FML%2C+Quantitative+Analysis%2C+Agentic+AI)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2000&pause=800&color=C668EE&center=true&vCenter=true&multiline=true&width=1200&height=200&lines=>+R%26D+Engineer+%40+Adept+(ATS)+Inc.+%7C+Fullstack+Developer+%40+Finova+Solutions;>+National+AI+Hackathon+Runner-up+%40+Replit+AI+%7C+Research+Assistant+%40+PCN+Lab;>+Lead+Tech+Workshops+%40+GDGoC+%7C+Sponsorships+Lead+%40+IBM+Qiskit+Fall+Fest;>+BSc+Financial+Technology+%40+FAST+NUCES+%7C+Year+4+%7C+Graduating+2027;>+Specializing%3A+AI%2FML%2C+Quantitative+Analysis%2C+Agentic+AI)
 
 </div>
 
@@ -37,7 +27,14 @@ muskan@devspace:~$ echo "AI/ML Enthusiast • Systems Researcher"
 - 🌱 Always learning, building, and experimenting with emerging tech
 - 🔭 I’m looking forward to collaborate on anything I find interesting
 
+
 ---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/quote_dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/plates/quote_light.svg" />
+  <img src="./assets/plates/quote_dark.svg" width="100%" alt="The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves. Ada Lovelace, Notes, 1843." />
+</picture>
 
 
 <picture>
@@ -244,13 +241,13 @@ AI-driven framework:
 
 ## 🎓 Education
 - **BSc Financial Technology**, FAST-NUCES Islamabad · Dean's List of Honor
-  - FYP: *Multimodal Voice Phishing Risk Detection & Explainable Alerting for Financial Fraud Prevention*, supervised by Dr. Usama Arshad
-- **A-Levels in Computer Science**, Bahria College Islamabad
+  - FYP: *SayaAI: A Consent-Based Multimodal Vishing Risk Detection & Explainable Alerting Agentic System for Financial Fraud Prevention*
+- **A-Levels in Computer Science**, Cambridge University
 - **O-Levels in Pre-Engineering**, Bahria College Islamabad
 
 
 ## ⚙️ Interests
-📝 Journaling | 🎨 Interior Design | 🎬 Movies | 📖 Books | 🎾 Court Tennis | 🎮 Offline Games | ♟️ Chess | 🏔️ Travel | 🗣️ Languages
+📝 Journaling | 🎨 Interior Design | 🎬 Movies | 📖 Books | 🎾 Court Tennis | 🎮 Games | ♟️ Chess | 🏔️ Travel | 🗣️ Languages
 
 
 ## 💼 Connect with Me
