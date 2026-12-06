@@ -135,7 +135,7 @@ AI-driven framework:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/plates/domains_dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/plates/domains_light.svg" />
-  <img src="./assets/plates/domains_dark.svg" width="100%" alt="Five domains orbiting one habit. Agentic AI: CrewAI, LangGraph, multi-agent. FinTech research: vishing detection, fraud prevention. Computer vision: OpenCV, MediaPipe. Quant systems: analysis, feature engineering. Machine learning: PyTorch, Bi-LSTM, TensorFlow. The habit: turn data into models, then into insight." />
+  <img src="./assets/plates/domains_dark.svg" width="100%" alt="Five domains orbiting one habit. Agentic AI and RAG: LangGraph, CrewAI, system architecture. FinTech research: vishing detection, quant finance. Computer vision: OpenCV, MediaPipe. NLP research: Roman Urdu, Urdu speech, legal NLP. Deep learning: PyTorch, Bi-LSTM, TensorFlow. The habit: turn data into models, then into insight." />
 </picture>
 
 ---
